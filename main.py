@@ -4,7 +4,7 @@ from pydantic import BaseModel
 app = FastAPI()
 
 
-class book(BaseModel):
+class Book(BaseModel):
     title: str
     author: str
     year: int
