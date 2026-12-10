@@ -19,7 +19,7 @@ def list_books():
 
 
 @app.post("/books")
-def addBook(new_book: book):
+def add_book(new_book: book):
     books.append(new_book)
     print(books)
     return new_book
