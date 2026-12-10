@@ -34,6 +34,6 @@ def get_book(index: int):
 
 
 @app.delete("/books/{index}")
-def delete_book(index):
+def delete_book(index: int):
     books.pop(index)
     return {"deleted":True}
